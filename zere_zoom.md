@@ -1,0 +1,1 @@
+![zere_zoom](https://i.imgur.com/O6JCQuo.png)
